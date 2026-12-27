@@ -15,6 +15,12 @@
       "address": "0x664d739e6fc4e06d36e975fb6850beafd2af16c8",
       "txHash": "0xf17878c59aa9f17c6ec361e08659bf781fcda0ff35c07aaec69e0da751a2b6e0",
       "explorerUrl": "https://sepolia.basescan.org/address/0x664d739e6fc4e06d36e975fb6850beafd2af16c8"
+    },
+    "SatoshiDAOTreasuryV2": {
+      "address": "0xa62b213951685b2030218346c37ae1744cfcffb9",
+      "txHash": "0x8bbbecbb5f8c549a2f2f981dbe200d4dbc82ad6692ec1f9524e1a23dafceaf9f",
+      "explorerUrl": "https://sepolia.basescan.org/address/0xa62b213951685b2030218346c37ae1744cfcffb9",
+      "fixesIssue": "TheMoonlightLabs/satoshi-dao#1"
     }
   },
   "transactions": {
