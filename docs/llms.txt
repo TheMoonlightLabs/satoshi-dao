@@ -1,0 +1,6 @@
+# SatoshiDAO ($SDAO) Treasury & Governance Dashboard
+> Interactive GitHub Pages dashboard for querying Base Sepolia treasury balances and contract state.
+
+## Links
+- [GitHub Repo](https://github.com/TheMoonlightLabs/satoshi-dao): Smart contracts & governance
+- [Base Sepolia Explorer](https://sepolia.basescan.org/): On-chain verification
