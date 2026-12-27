@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SatoshiDAO ($SDAO) — Base Sepolia Treasury &amp; Governance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">SDAO</div>
+        <div>
+          <h1>SatoshiDAO Treasury V2</h1>
+          <p>Base Sepolia On-Chain Governance &amp; Treasury Dashboard</p>
+        </div>
+      </div>
+      <div class="links">
+        <span class="pill" id="rpc-status"><span class="dot"></span> Base Sepolia: Checking...</span>
+        <a href="llms.txt" class="nav-btn">llms.txt</a>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div class="card-head">
+          <h2>Live Treasury Lookup</h2>
+          <span class="badge">BASE SEPOLIA (84532)</span>
+        </div>
+        <div class="input-row">
+          <input type="text" id="addr-input" placeholder="0x... Treasury or Token Address" value="0x0000000000000000000000000000000000000000" />
+          <button id="btn-query" class="btn">Query RPC</button>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="label">ETH BALANCE</span>
+            <span class="val" id="eth-bal">—</span>
+          </div>
+          <div class="stat">
+            <span class="label">LATEST BLOCK</span>
+            <span class="val" id="block-num">—</span>
+          </div>
+          <div class="stat">
+            <span class="label">CONTRACT CODE</span>
+            <span class="val" id="code-status">—</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Governance &amp; Security</h2>
+          <span class="badge">AUDITED V2</span>
+        </div>
+        <ul class="info-list">
+          <li><strong>Repository:</strong> <a href="https://github.com/TheMoonlightLabs/satoshi-dao" target="_blank" rel="noopener">TheMoonlightLabs/satoshi-dao</a></li>
+          <li><strong>Network:</strong> Base Sepolia Testnet (Chain ID <code>84532</code>)</li>
+          <li><strong>Explorer:</strong> <a href="https://sepolia.basescan.org/" target="_blank" rel="noopener">sepolia.basescan.org</a></li>
+          <li><strong>Dual-Audience:</strong> Machine-readable <a href="llms.txt">llms.txt</a> included</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
